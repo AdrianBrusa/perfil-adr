@@ -80,48 +80,48 @@ export const PersonalHero: React.FC<PersonalHeroProps> = ({ onNavigate }) => {
             </div>
 
             {/* Short Bio */}
-            <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 text-justify lg:text-left">
+            <p className="text-slate-300 text-sm sm:text-base lg:text-[17px] leading-relaxed text-justify lg:text-left">
               Más de <strong>41 años de trayectoria tecnológica (1985 – 2026)</strong>: desde el génesis autodidacta con Sprites y TI Extended BASIC en una Texas Instruments TI-99/4A y formación universitaria (Pascal, Cobol, C en UTN), hasta el desarrollo de plataformas SaaS modernas (Next.js, TypeScript) y la orquestación de agentes de IA de última generación (Claude Code, Cursor, DeepSeek R1, GPT-4o, Gemini 2.5).
             </p>
 
-            {/* Action Buttons */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3 pt-1">
+            {/* Action Buttons - Distributed cleanly across the space */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 pt-2">
               <button
                 id="hero-explore-timeline-btn"
                 onClick={() => onNavigate('timeline')}
-                className="flex items-center space-x-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-indigo-600/30 transition-all cursor-pointer transform hover:-translate-y-0.5"
+                className="flex items-center justify-center space-x-2 px-4 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-indigo-600/30 transition-all cursor-pointer transform hover:-translate-y-0.5"
               >
-                <Briefcase className="w-4 h-4" />
-                <span>Ver Trayectoria (1985–2026)</span>
-                <ArrowRight className="w-4 h-4" />
+                <Briefcase className="w-4 h-4 shrink-0" />
+                <span className="truncate">Ver Trayectoria (1985–2026)</span>
+                <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
 
               <button
                 id="hero-explore-studio-btn"
                 onClick={() => onNavigate('studio')}
-                className="flex items-center space-x-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold text-xs sm:text-sm transition-all cursor-pointer"
+                className="flex items-center justify-center space-x-2 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold text-xs sm:text-sm transition-all cursor-pointer hover:border-slate-600"
               >
-                <Globe className="w-4 h-4 text-cyan-400" />
-                <span>Flash Prg Studio</span>
+                <Globe className="w-4 h-4 text-cyan-400 shrink-0" />
+                <span className="truncate">Flash Prg Studio</span>
               </button>
 
               <button
                 id="hero-download-docx-btn"
                 onClick={handleDownloadDocx}
                 disabled={isExporting}
-                className="flex items-center space-x-2 px-4 py-2.5 sm:py-3 rounded-xl bg-blue-600/80 hover:bg-blue-600 text-white text-xs sm:text-sm font-semibold border border-blue-500/40 transition-all cursor-pointer disabled:opacity-50"
+                className="flex items-center justify-center space-x-2 px-4 py-3 rounded-xl bg-blue-600/80 hover:bg-blue-600 text-white text-xs sm:text-sm font-semibold border border-blue-500/40 transition-all cursor-pointer disabled:opacity-50"
               >
-                <Download className="w-4 h-4 text-blue-200" />
-                <span>{isExporting ? 'Generando...' : 'Descargar CV Word (.docx)'}</span>
+                <Download className="w-4 h-4 text-blue-200 shrink-0" />
+                <span className="truncate">{isExporting ? 'Generando...' : 'Descargar CV Word (.docx)'}</span>
               </button>
 
               <button
                 id="hero-view-cv-btn"
                 onClick={() => onNavigate('cv')}
-                className="flex items-center space-x-2 px-4 py-2.5 sm:py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 text-xs sm:text-sm font-semibold transition-all cursor-pointer"
+                className="flex items-center justify-center space-x-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 text-xs sm:text-sm font-semibold transition-all cursor-pointer hover:border-slate-700"
               >
-                <FileCode className="w-4 h-4 text-amber-400" />
-                <span>Ver CV / Formatos</span>
+                <FileCode className="w-4 h-4 text-amber-400 shrink-0" />
+                <span className="truncate">Ver CV / Formatos</span>
               </button>
             </div>
 
