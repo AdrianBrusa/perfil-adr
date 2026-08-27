@@ -184,7 +184,7 @@ export async function exportCVToWord() {
           createBullet('', 'Sistema de orden de méritos de Interinatos y Suplencias en E.N.E.T. Nº 6 en lenguaje Basic Texas Instruments (1990).'),
           createBullet('', '1989: Desarrollo de tres Sistemas de Gestión implementados en Pascal, Cobol y C para optimización comercial y registro de ventas.'),
           createBullet('', '1986 – 1988: Desarrollo de programas algorítmicos en Pascal (Programación I), Cobol (Programación II) y C (Programación III) en UTN Facultad Regional Rosario.'),
-          createBullet('', '1985 (Génesis Autodidacta): Representación gráfica y animación por hardware (Sprites) de motor de 2 tiempos en Texas Instruments TI-99/4A en TI BASIC con grabación en casete de audio en E.N.E.T. Nº 10, realizado de forma 100% autodidacta guiado únicamente por el manual de fábrica.'),
+          createBullet('', '1985 (Génesis Autodidacta): Representación gráfica y animación por hardware (Sprites) de motor de 2 tiempos en Texas Instruments TI-99/4A en TI Extended BASIC con grabación en casete de audio en E.N.E.T. Nº 10, realizado de forma 100% autodidacta guiado únicamente por el manual de fábrica.'),
 
           // SECTION: Educación & Formación
           createHeading('🎓 Educación & Formación Académica'),

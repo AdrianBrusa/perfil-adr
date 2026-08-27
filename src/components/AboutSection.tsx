@@ -63,7 +63,7 @@ export const AboutSection: React.FC = () => {
                 Graduado como <strong>Técnico Mecánico en Máquinas Herramientas</strong> en 1985 (E.N.E.T. Nº 10 - C.O.N.E.T.), cursó <strong>Ingeniería en Sistemas de Información</strong> en la <strong>UTN Facultad Regional Rosario</strong> (1986–1988: formación profunda en Pascal, Cobol y C) y se graduó como <strong>Analista de Sistemas de Computación</strong> en 1996 (Instituto Belgrano).
               </p>
               <p>
-                <strong>Pionero autodidacta desde 1985:</strong> En su época de estudiante secundario, sin saber programar previamente y con el manual de fábrica de la máquina como única guía, logró dar vida y animar mediante Sprites por hardware el ciclo de un motor de dos tiempos en una <strong>Texas Instruments TI-99/4A</strong> con almacenamiento en cinta de casete de audio.
+                <strong>Pionero autodidacta desde 1985:</strong> En su época de estudiante secundario, sin saber programar previamente y con el manual de fábrica de la máquina como única guía, logró dar vida y animar mediante Sprites por hardware el ciclo de un motor de dos tiempos en una <strong>Texas Instruments TI-99/4A</strong> con <strong>TI Extended BASIC</strong> y almacenamiento en cinta de casete de audio.
               </p>
               <p>
                 Dedicó <strong>33 años y 2 meses continuos a la docencia técnica en Informática</strong> (desde noviembre de 1986 hasta enero de 2020) en la <strong>E.E.T. Nº 468</strong> (ex E.N.E.T. Nº 6), formando a generaciones enteras de programadores en algoritmos, estructuras de datos, lógica de control y sistemas informáticos.

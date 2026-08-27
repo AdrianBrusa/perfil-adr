@@ -81,7 +81,7 @@ export const PersonalHero: React.FC<PersonalHeroProps> = ({ onNavigate }) => {
 
             {/* Short Bio */}
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 text-justify lg:text-left">
-              Más de <strong>41 años de trayectoria tecnológica (1985 – 2026)</strong>: desde el génesis autodidacta con Sprites y TI BASIC en una Texas Instruments TI-99/4A y formación universitaria (Pascal, Cobol, C en UTN), hasta el desarrollo de plataformas SaaS modernas (Next.js, TypeScript) y la orquestación de agentes de IA de última generación (Claude Code, Cursor, DeepSeek R1, GPT-4o, Gemini 2.5).
+              Más de <strong>41 años de trayectoria tecnológica (1985 – 2026)</strong>: desde el génesis autodidacta con Sprites y TI Extended BASIC en una Texas Instruments TI-99/4A y formación universitaria (Pascal, Cobol, C en UTN), hasta el desarrollo de plataformas SaaS modernas (Next.js, TypeScript) y la orquestación de agentes de IA de última generación (Claude Code, Cursor, DeepSeek R1, GPT-4o, Gemini 2.5).
             </p>
 
             {/* Action Buttons */}

@@ -11,7 +11,7 @@ export const CV_MARKDOWN_CONTENT = `# Adrian Marcelo Brusa
 
 **Analista de Sistemas de Computación**, **Técnico Mecánico**, **Ex Docente de Informática (33+ años)** y **Especialista en IA & Prompt Engineering** con más de cuatro décadas de trayectoria continua en desarrollo de software, robótica, automatización y arquitecturas de sistemas (1985 – 2026). Bilingüe nativo-fluido formado escolarmente en **Los Ángeles, California, EE. UU.** (1970–1979).
 
-Pionero autodidacta desde 1985, cuando sin conocimientos previos de programación y guiado únicamente por el manual de uso de fábrica, desarrolló la animación gráfica por hardware (Sprites) de un motor de dos tiempos en una **Texas Instruments TI-99/4A** con grabación en cinta de casete de audio. Continuó con rigurosa formación universitaria en **Ingeniería en Sistemas de Información (UTN Rosario: Pascal, Cobol, C)** y titulación superior como **Analista de Sistemas de Computación** (Instituto Belgrano).
+Pionero autodidacta desde 1985, cuando sin conocimientos previos de programación y guiado únicamente por el manual de uso de fábrica, desarrolló la animación gráfica por hardware (Sprites) de un motor de dos tiempos en una **Texas Instruments TI-99/4A** en **TI Extended BASIC** con grabación en cinta de casete de audio. Continuó con rigurosa formación universitaria en **Ingeniería en Sistemas de Información (UTN Rosario: Pascal, Cobol, C)** y titulación superior como **Analista de Sistemas de Computación** (Instituto Belgrano).
 
 Fundador y Director de **Flash Prg Studio** ([flashprgstudio.com](https://www.flashprgstudio.com)). Experto en la convergencia de la ingeniería de software clásica (análisis algorítmico, bases de datos SQL, C, Python, Next.js) con la vanguardia de la **Inteligencia Artificial Generativa**, orquestación de agentes autónomos (**Claude Code, Cursor Composer, Roo Code, Continue**) y modelos de razonamiento profundo (**DeepSeek R1, OpenAI o1/o3/GPT-4o, Google Gemini 2.0/2.5, Grok-3**).
 
@@ -34,7 +34,7 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
 * **Ecosistema Móvil**: Publicación en Google Play Console, compilación de Android App Bundles (\`.aab\`), gestión de Keystores (\`.jks\`), ASO y pruebas cerradas.
 
 ### Trayectoria en Lenguajes & Arquitecturas Históricas (1985 – 2019)
-* **Lenguajes & Paradigmas**: C, C#, Python, Delphi, Visual Basic (VB3 a VB6), FoxBase, Turbo Pascal, Cobol, TI BASIC (Texas Instruments TI-99/4A), Assembly/Lógica de bajo nivel.
+* **Lenguajes & Paradigmas**: C, C#, Python, Delphi, Visual Basic (VB3 a VB6), FoxBase, Turbo Pascal, Cobol, TI Extended BASIC (Texas Instruments TI-99/4A), Assembly/Lógica de bajo nivel.
 * **Hardware, Robótica & Domótica**: Automatización e informatización de robots neumáticos controlados por PC (C / Basic), interfaces RS-232/Paralelo, sistemas domóticos, IoT y circuitos electrónicos.
 
 ---

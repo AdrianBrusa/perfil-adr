@@ -38,7 +38,7 @@ export const PERSONAL_INFO = {
   headline: "Especialista en IA & Prompt Engineer | Analista de Sistemas & Full-Stack Developer | Creador de Flash Prg Studio (flashprgstudio.com) | Ex Docente de Informática (33 años) | AI Code Agents & Reasoning LLMs",
   bioParagraphs: [
     "Analista de Sistemas de Computación, Técnico Mecánico y Especialista en Inteligencia Artificial & Prompt Engineering con más de cuatro décadas de trayectoria continua en desarrollo de software, robótica, automatización y docencia técnica (1985 – 2026).",
-    "Pionero autodidacta desde 1985, comenzando con programación de gráficos y Sprites en TI BASIC en una Texas Instruments TI-99/4A guiado exclusivamente por el manual de fábrica y almacenamiento en casete, seguido por formación universitaria en Ingeniería en Sistemas (UTN Rosario: Pascal, Cobol, C) y título de Analista de Sistemas (Instituto Belgrano).",
+    "Pionero autodidacta desde 1985, comenzando con programación de gráficos y Sprites en TI Extended BASIC en una Texas Instruments TI-99/4A guiado exclusivamente por el manual de fábrica y almacenamiento en casete, seguido por formación universitaria en Ingeniería en Sistemas (UTN Rosario: Pascal, Cobol, C) y título de Analista de Sistemas (Instituto Belgrano).",
     "Bilingüe nativo-fluido formado escolarmente en Los Ángeles, California, EE. UU. (1970–1979: Lincoln Elementary School en Lynwood y Our Lady of the Rosary Junior High School en Paramount).",
     "Fundador y Director de Flash Prg Studio (flashprgstudio.com), estudio especializado en desarrollo de software AI-Native, dashboards SaaS, soluciones empresariales y orquestación de modelos de lenguaje.",
     "Formador de generaciones de técnicos e informáticos con 33 años y 2 meses de cátedra ininterrumpida como Docente de Informática en E.E.T. Nº 468 (ex E.N.E.T. Nº 6), desde 1986 hasta 2020.",
@@ -295,12 +295,12 @@ export const TIMELINE_DATA: TimelineItem[] = [
     year: "1985",
     title: "Génesis Autodidacta: Representación Gráfica y Animación de Motor de 2 Tiempos en TI-99/4A",
     category: "robotics",
-    tech: ["Texas Instruments TI-99/4A", "TI BASIC", "Sprites de Hardware", "Grabación en Casete de Audio"],
+    tech: ["Texas Instruments TI-99/4A", "TI Extended BASIC", "Sprites de Hardware", "Grabación en Casete de Audio"],
     clientOrOrg: "E.N.E.T. Nº 10 (hoy E.E.T. Nº 471)",
     description: "Hito fundacional épico: sin saber programar previamente y de forma 100% autodidacta guiado únicamente por el manual de uso de fábrica, desarrollo de la simulación gráfica y animación de los ciclos de un motor de dos tiempos utilizando Sprites por hardware en una Texas Instruments TI-99/4A con almacenamiento y carga en cinta de casete de audio.",
     highlights: [
       "Desarrollo 100% autodidacta con el manual de uso como única guía",
-      "Programación de Sprites y patrones de píxeles en TI BASIC",
+      "Programación de Sprites y patrones de píxeles en TI Extended BASIC",
       "Almacenamiento y carga de código en cinta de casete analógica"
     ],
     isFeatured: true
