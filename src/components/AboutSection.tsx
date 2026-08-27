@@ -17,7 +17,7 @@ import { PERSONAL_INFO, EDUCATION_DATA } from '../data/personalData';
 export const AboutSection: React.FC = () => {
   return (
     <section id="about-section" className="py-12 bg-slate-950 text-slate-100 border-b border-slate-850">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4 space-y-12">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-indigo-950/80 border border-indigo-700/50 text-indigo-300 text-xs font-semibold">
@@ -36,23 +36,40 @@ export const AboutSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Main Story (8 cols) */}
           <div className="lg:col-span-7 space-y-5 bg-slate-900/80 rounded-2xl border border-slate-800 p-6 sm:p-8">
-            <h3 className="text-xl font-bold text-white flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-indigo-400" />
-              <span>Resumen Ejecutivo & Filosofía Profesional</span>
-            </h3>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-4 pb-4 border-b border-slate-800">
+              <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden ring-2 ring-indigo-500/60 shadow-lg shadow-indigo-600/30 bg-slate-950 shrink-0">
+                <img
+                  src="/profile_photo.jpg"
+                  alt="Adrian Marcelo Brusa"
+                  className="w-full h-full object-cover object-center"
+                  onError={(e) => { e.currentTarget.src = '/profile.png'; }}
+                  referrerPolicy="no-referrer"
+                />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white flex items-center gap-2">
+                  <Sparkles className="w-5 h-5 text-indigo-400" />
+                  <span>Resumen Ejecutivo & Filosofía Profesional</span>
+                </h3>
+                <p className="text-xs text-indigo-400 font-semibold mt-0.5">Adrian Marcelo Brusa • Analista de Sistemas de Computación</p>
+              </div>
+            </div>
 
             <div className="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
               <p>
                 Nacido el <strong>24 de junio de 1966</strong> en Rosario, Santa Fe, Argentina. Vivió y se formó escolarmente en <strong>Los Ángeles, California, EE. UU.</strong> entre 1970 y 1979 (Lincoln Elementary School en Lynwood y Our Lady of the Rosary Junior High School en Paramount), alcanzando un <strong>dominio bilingüe nativo del idioma inglés</strong>.
               </p>
               <p>
-                Graduado como <strong>Técnico Mecánico en Máquinas Herramientas</strong> en 1985 (E.N.E.T. Nº 10 - C.O.N.E.T.) y como <strong>Analista de Sistemas de Computación</strong> en 1996 (Instituto Belgrano).
+                Graduado como <strong>Técnico Mecánico en Máquinas Herramientas</strong> en 1985 (E.N.E.T. Nº 10 - C.O.N.E.T.), cursó <strong>Ingeniería en Sistemas de Información</strong> en la <strong>UTN Facultad Regional Rosario</strong> (1986–1988: formación profunda en Pascal, Cobol y C) y se graduó como <strong>Analista de Sistemas de Computación</strong> en 1996 (Instituto Belgrano).
+              </p>
+              <p>
+                <strong>Pionero autodidacta desde 1985:</strong> En su época de estudiante secundario, sin saber programar previamente y con el manual de fábrica de la máquina como única guía, logró dar vida y animar mediante Sprites por hardware el ciclo de un motor de dos tiempos en una <strong>Texas Instruments TI-99/4A</strong> con almacenamiento en cinta de casete de audio.
               </p>
               <p>
                 Dedicó <strong>33 años y 2 meses continuos a la docencia técnica en Informática</strong> (desde noviembre de 1986 hasta enero de 2020) en la <strong>E.E.T. Nº 468</strong> (ex E.N.E.T. Nº 6), formando a generaciones enteras de programadores en algoritmos, estructuras de datos, lógica de control y sistemas informáticos.
               </p>
               <p>
-                Actualmente es Fundador y Director de <strong>Flash Prg Studio</strong> (<a href="https://flashprgstudio.com" target="_blank" rel="noreferrer" className="text-indigo-400 underline font-semibold">flashprgstudio.com</a> y <a href="https://flashprg.com.ar" target="_blank" rel="noreferrer" className="text-indigo-400 underline font-semibold">flashprg.com.ar</a>), donde lidera el desarrollo de plataformas SaaS modernas (Next.js, TypeScript), dashboards interactivos, arquitecturas en la nube y la aceleración de software mediante agentes de IA de última generación (Claude Code, Cursor Composer, Roo Code, DeepSeek R1, GPT-4o, Gemini 2.5).
+                Actualmente es Fundador y Director de <strong>Flash Prg Studio</strong> (<a href="https://flashprgstudio.com" target="_blank" rel="noreferrer" className="text-indigo-400 underline font-semibold">flashprgstudio.com</a>), donde lidera el desarrollo de plataformas SaaS modernas (Next.js, TypeScript), dashboards interactivos, arquitecturas en la nube y la aceleración de software mediante agentes de IA de última generación (Claude Code, Cursor Composer, Roo Code, DeepSeek R1, GPT-4o, Gemini 2.5).
               </p>
             </div>
 

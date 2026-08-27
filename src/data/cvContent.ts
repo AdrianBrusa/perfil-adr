@@ -9,7 +9,9 @@ export const CV_MARKDOWN_CONTENT = `# Adrian Marcelo Brusa
 
 ## 🚀 Perfil Profesional & Resumen Ejecutivo
 
-**Analista de Sistemas de Computación**, **Técnico Mecánico**, **Ex Docente de Informática (33+ años)** y **Especialista en IA & Prompt Engineering** con más de tres décadas de trayectoria continua en desarrollo de software, robótica, automatización y arquitecturas de sistemas (1990 – 2026). Bilingüe nativo-fluido formado escolarmente en **Los Ángeles, California, EE. UU.** (1970–1979).
+**Analista de Sistemas de Computación**, **Técnico Mecánico**, **Ex Docente de Informática (33+ años)** y **Especialista en IA & Prompt Engineering** con más de cuatro décadas de trayectoria continua en desarrollo de software, robótica, automatización y arquitecturas de sistemas (1985 – 2026). Bilingüe nativo-fluido formado escolarmente en **Los Ángeles, California, EE. UU.** (1970–1979).
+
+Pionero autodidacta desde 1985, cuando sin conocimientos previos de programación y guiado únicamente por el manual de uso de fábrica, desarrolló la animación gráfica por hardware (Sprites) de un motor de dos tiempos en una **Texas Instruments TI-99/4A** con grabación en cinta de casete de audio. Continuó con rigurosa formación universitaria en **Ingeniería en Sistemas de Información (UTN Rosario: Pascal, Cobol, C)** y titulación superior como **Analista de Sistemas de Computación** (Instituto Belgrano).
 
 Fundador y Director de **Flash Prg Studio** ([flashprgstudio.com](https://www.flashprgstudio.com)). Experto en la convergencia de la ingeniería de software clásica (análisis algorítmico, bases de datos SQL, C, Python, Next.js) con la vanguardia de la **Inteligencia Artificial Generativa**, orquestación de agentes autónomos (**Claude Code, Cursor Composer, Roo Code, Continue**) y modelos de razonamiento profundo (**DeepSeek R1, OpenAI o1/o3/GPT-4o, Google Gemini 2.0/2.5, Grok-3**).
 
@@ -31,8 +33,8 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
 * **Sistemas & Plataformas**: Linux (administración y terminal), Windows, Git/GitHub, Dashboards SaaS, ERPs y CRMs a medida.
 * **Ecosistema Móvil**: Publicación en Google Play Console, compilación de Android App Bundles (\`.aab\`), gestión de Keystores (\`.jks\`), ASO y pruebas cerradas.
 
-### Trayectoria en Lenguajes & Arquitecturas Históricas (1990 – 2019)
-* **Lenguajes & Paradigmas**: C, C#, Python, Delphi, Visual Basic (VB3 a VB6), FoxBase, Basic TI (Texas Instruments), Assembly/Lógica de bajo nivel.
+### Trayectoria en Lenguajes & Arquitecturas Históricas (1985 – 2019)
+* **Lenguajes & Paradigmas**: C, C#, Python, Delphi, Visual Basic (VB3 a VB6), FoxBase, Turbo Pascal, Cobol, TI BASIC (Texas Instruments TI-99/4A), Assembly/Lógica de bajo nivel.
 * **Hardware, Robótica & Domótica**: Automatización e informatización de robots neumáticos controlados por PC (C / Basic), interfaces RS-232/Paralelo, sistemas domóticos, IoT y circuitos electrónicos.
 
 ---
@@ -41,7 +43,7 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
 
 ### Fundador, Lead Developer & AI Specialist | Flash Prg Studio
 *Rosario, Argentina / Remoto | 2020 – Presente*  
-*Web: [flashprgstudio.com](https://www.flashprgstudio.com) / [flashprg.com.ar](https://www.flashprg.com.ar)*
+*Web: [flashprgstudio.com](https://flashprgstudio.com)*
 * **Desarrollo de Soluciones SaaS & AI-Native (2023 – 2026)**: Creación de paneles de administración, dashboards empresariales y plataformas SaaS construidas con Next.js, TypeScript y Tailwind CSS, integrando flujos acelerados con agentes Claude Code, Cursor y DeepSeek R1.
 * **AI Specialist & Prompt Engineering Hub (2025 – 2026)**: Plataforma interactiva para la creación, estimación de tokens y orquestación de prompts multi-herramienta (10 plataformas de IA) y roadmap para Google Play Store.
 * **Sistemas de Gestión Cripto & Blockchain (2022)**: Arquitectura backend en Python, Flask e interacción con contratos inteligentes y datos de blockchain.
@@ -55,7 +57,7 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
 * **Desarrollo Institucional (1990)**: Creación e implementación del sistema informático de orden de méritos de Interinatos y Suplencias en lenguaje Basic (Texas Instruments).
 
 ### Ingeniero de Software, Desarrollador & Consultor de Sistemas
-*Consultoría Independiente & Proyectos | 1990 – 2019*
+*Consultoría Independiente & Proyectos | 1985 – 2019*
 * **Desarrollo Web & Plataformas Empresariales (2012 – 2019)**:
   * Sistemas de Gestión Empresarial y Contable desarrollados en Python (Flask), C# y bases de datos SQL relacionales.
   * Automatización y control de robots neumáticos industriales mediante software en lenguaje C (2018).
@@ -66,6 +68,12 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
   * **1993**: Informatización y control de Robot Neumático desde PC (Lenguaje Basic).
   * **1991 – 1992**: Sistemas de Gestión Comercial y Contaduría en FoxBase (Verdulería El Ángel y estudios contables).
   * **1990**: Sistema computarizado de orden de méritos de Interinatos y Suplencias para E.N.E.T. Nº 6 en lenguaje Basic (Texas Instruments).
+* **Pionero Autodidacta & Década Formativa (1985 – 1989)**:
+  * **1989**: Desarrollo de **Sistemas de Gestión Multi-Paradigma** implementados en tres lenguajes fundamentales: Turbo Pascal, Cobol y C para registro de ventas, compras y control comercial.
+  * **1988**: Desarrollo de Programas y Sistemas algorítmicos en **Lenguaje C** para la cátedra Programación III (UTN Rosario - Ingeniería en Sistemas).
+  * **1987**: Desarrollo de Programas y Sistemas de procesamiento por lotes y archivos en **Cobol** para la cátedra Programación II (UTN Rosario - Ingeniería en Sistemas).
+  * **1986**: Desarrollo de Programas y Sistemas estructurados en **Pascal** para la cátedra Programación I (UTN Rosario - Ingeniería en Sistemas).
+  * **1985 (Génesis Autodidacta)**: Representación gráfica y animación por hardware (Sprites) de un motor de dos tiempos en una Texas Instruments TI-99/4A en lenguaje **TI BASIC**, en la E.N.E.T. Nº 10 (hoy E.E.T. Nº 471). Realizado de forma 100% autodidacta sin conocimientos previos de programación, guiado exclusivamente por el manual de fábrica y con almacenamiento en cinta de casete de audio.
 
 ---
 
@@ -74,6 +82,9 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
 * **Analista de Sistemas de Computación** (1996)  
   *Instituto Belgrano — Rosario, Santa Fe, Argentina*  
   *(Equivalente internacional a B.S. in Computer Systems Analysis / Information Systems)*
+* **Ingeniería en Sistemas de Información (Trayecto Académico)** (1986 – 1988)  
+  *Universidad Tecnológica Nacional (UTN) - Facultad Regional Rosario*  
+  *Materias clave: Programación I (Pascal), Programación II (Cobol), Programación III (C)*
 * **Técnico Mecánico en Máquinas Herramientas** (1985)  
   *E.N.E.T. Nº 10 - C.O.N.E.T. — Rosario, Santa Fe, Argentina*
 * **Educación Primaria y Secundaria Básica en Estados Unidos** (1970 – 1979)  
@@ -94,3 +105,4 @@ Formador de generaciones de profesionales técnicos con 33 años y 2 meses de c�
 * **Inglés**: Bilingüe / Fluido nativo (9 años de residencia y escolarización completa en Los Ángeles, California, EE. UU.).
 * **Español**: Nativo.
 `;
+

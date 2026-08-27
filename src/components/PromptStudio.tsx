@@ -117,7 +117,7 @@ ${objectiveInput}
 
   return (
     <section id="prompt-studio-section" className="py-12 bg-slate-950 text-slate-100 border-t border-slate-800/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-md bg-cyan-950/60 border border-cyan-800/40 text-xs font-semibold text-cyan-300 mb-2">

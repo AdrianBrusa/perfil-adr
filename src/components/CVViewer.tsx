@@ -93,7 +93,7 @@ export const CVViewer: React.FC<CVViewerProps> = ({ cvMarkdown }) => {
 
   return (
     <section id="cv-viewer-section" className="py-10 bg-slate-950 text-slate-100 border-t border-slate-800/80">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4">
         {/* Top Header */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between pb-6 border-b border-slate-800 gap-4 mb-6 print:hidden">
           <div>
@@ -432,7 +432,7 @@ export const CVViewer: React.FC<CVViewerProps> = ({ cvMarkdown }) => {
                 <div className="p-4 bg-indigo-950/40 border border-indigo-800/40 rounded-xl">
                   <span className="px-2 py-0.5 rounded bg-indigo-600 text-white font-bold text-[11px]">2025 – 2026</span>
                   <div className="mt-2 text-slate-200 font-sans">
-                    <strong>Flash Prg Studio & Ecosistema IA:</strong> Portal oficial <a href="https://flashprgstudio.com" target="_blank" rel="noreferrer" className="text-indigo-400 underline">flashprgstudio.com</a> y <a href="https://flashprg.com.ar" target="_blank" rel="noreferrer" className="text-indigo-400 underline">flashprg.com.ar</a>. Dashboards SaaS, plataformas interactivas en Next.js, TypeScript y orquestación de agentes de IA (Claude Code, Cursor, DeepSeek R1).
+                    <strong>Flash Prg Studio & Ecosistema IA:</strong> Portal oficial <a href="https://flashprgstudio.com" target="_blank" rel="noreferrer" className="text-indigo-400 underline">flashprgstudio.com</a>. Dashboards SaaS, plataformas interactivas en Next.js, TypeScript y orquestación de agentes de IA (Claude Code, Cursor, DeepSeek R1).
                   </div>
                 </div>
 

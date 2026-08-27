@@ -26,7 +26,7 @@ export const FlashPrgStudioSection: React.FC<FlashPrgStudioSectionProps> = ({
 }) => {
   return (
     <section id="flashprg-studio-section" className="py-12 bg-slate-950 text-slate-100 border-b border-slate-850">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4 space-y-10">
         {/* Banner Header */}
         <div className="bg-gradient-to-r from-indigo-950/90 via-slate-900 to-cyan-950/70 rounded-3xl border border-indigo-800/50 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
@@ -53,16 +53,6 @@ export const FlashPrgStudioSection: React.FC<FlashPrgStudioSectionProps> = ({
                 className="flex items-center space-x-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-indigo-600/30 transition-all cursor-pointer"
               >
                 <span>Visitar flashprgstudio.com</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
-
-              <a
-                href="https://flashprg.com.ar"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center space-x-2 px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs sm:text-sm transition-all cursor-pointer"
-              >
-                <span>Visitar flashprg.com.ar</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
             </div>

@@ -140,8 +140,8 @@ export async function exportCVToWord() {
           createBullet('Bases de Datos & Cloud: ', 'PostgreSQL, Supabase, Firebase (Firestore, Auth), SQL Server, MySQL, Docker, GCP.'),
           createBullet('Ecosistema Móvil: ', 'Google Play Console, compilación de Android App Bundles (.aab), gestión de Keystores (.jks), ASO y pruebas cerradas.'),
 
-          createSubheading('Trayectoria Histórica en Lenguajes & Robótica (1990 – 2019)'),
-          createBullet('Lenguajes & Paradigmas: ', 'C, C#, Python, Delphi, Visual Basic (VB3 a VB6), FoxBase, Basic TI (Texas Instruments).'),
+          createSubheading('Trayectoria Histórica en Lenguajes & Robótica (1985 – 2019)'),
+          createBullet('Lenguajes & Paradigmas: ', 'C, C#, Python, Delphi, Visual Basic (VB3 a VB6), FoxBase, Turbo Pascal, Cobol, TI BASIC (Texas Instruments TI-99/4A).'),
           createBullet('Robótica, Hardware & Domótica: ', 'Automatización e informatización de robots neumáticos controlados por PC (C / Basic), interfaces electrónicas, domótica y sensores.'),
 
           // SECTION: Experiencia Relevante
@@ -172,7 +172,7 @@ export async function exportCVToWord() {
             spacing: { before: 140, after: 40 },
             children: [
               new TextRun({ text: 'Ingeniero de Software, Analista de Sistemas & Automatización', bold: true, size: 24, color: '1A365D' }),
-              new TextRun({ text: ' (1990 – 2019)', italics: true, color: '718096' }),
+              new TextRun({ text: ' (1985 – 2019)', italics: true, color: '718096' }),
             ],
           }),
           createBullet('', 'Sistemas de gestión empresarial y contable en Python (Flask), C# y bases de datos SQL relacionales (2012 – 2018).'),
@@ -182,10 +182,14 @@ export async function exportCVToWord() {
           createBullet('', 'Sistemas de gestión para Mutual La Alianza, Almacenes Alba y sistema computarizado para pistas de carreras Scalextric en Visual Basic y SQL (1994 – 1997).'),
           createBullet('', 'Sistemas de gestión en FoxBase (Verdulería El Ángel y estudios contables, 1991 – 1992).'),
           createBullet('', 'Sistema de orden de méritos de Interinatos y Suplencias en E.N.E.T. Nº 6 en lenguaje Basic Texas Instruments (1990).'),
+          createBullet('', '1989: Desarrollo de tres Sistemas de Gestión implementados en Pascal, Cobol y C para optimización comercial y registro de ventas.'),
+          createBullet('', '1986 – 1988: Desarrollo de programas algorítmicos en Pascal (Programación I), Cobol (Programación II) y C (Programación III) en UTN Facultad Regional Rosario.'),
+          createBullet('', '1985 (Génesis Autodidacta): Representación gráfica y animación por hardware (Sprites) de motor de 2 tiempos en Texas Instruments TI-99/4A en TI BASIC con grabación en casete de audio en E.N.E.T. Nº 10, realizado de forma 100% autodidacta guiado únicamente por el manual de fábrica.'),
 
           // SECTION: Educación & Formación
           createHeading('🎓 Educación & Formación Académica'),
           createBullet('Analista de Sistemas de Computación (1996): ', 'Instituto Belgrano (Rosario, Santa Fe, Argentina). Equivalente a B.S. in Computer Systems Analysis / Information Systems.'),
+          createBullet('Ingeniería en Sistemas de Información (1986 – 1988): ', 'Universidad Tecnológica Nacional (UTN) - Facultad Regional Rosario. Trayecto formativo en algoritmia (Pascal, Cobol, C).'),
           createBullet('Técnico Mecánico en Máquinas Herramientas (1985): ', 'E.N.E.T. Nº 10 - C.O.N.E.T. (Rosario, Santa Fe, Argentina).'),
           createBullet('Educación Escolar en EE. UU. (1970 – 1979): ', 'Lincoln Elementary School (Lynwood, California, USA) y Our Lady of the Rosary Junior High School (Paramount, California, USA).'),
 

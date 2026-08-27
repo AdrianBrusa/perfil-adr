@@ -38,7 +38,7 @@ export const ContactSection: React.FC = () => {
 
   return (
     <section id="contact-section" className="py-12 bg-slate-950 text-slate-100 border-b border-slate-850">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4 space-y-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-indigo-950/80 border border-indigo-700/50 text-indigo-300 text-xs font-semibold">
@@ -102,19 +102,6 @@ export const ContactSection: React.FC = () => {
                   <div className="flex items-center space-x-2.5">
                     <Globe className="w-4 h-4 text-indigo-400" />
                     <span className="font-semibold">flashprgstudio.com</span>
-                  </div>
-                  <ExternalLink className="w-3.5 h-3.5 text-slate-500" />
-                </a>
-
-                <a
-                  href={PERSONAL_INFO.contact.websiteAlt}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex items-center justify-between p-3 rounded-xl bg-slate-950 border border-slate-800 hover:border-slate-700 transition-colors text-slate-300 hover:text-white"
-                >
-                  <div className="flex items-center space-x-2.5">
-                    <Globe className="w-4 h-4 text-cyan-400" />
-                    <span className="font-semibold">flashprg.com.ar</span>
                   </div>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-500" />
                 </a>

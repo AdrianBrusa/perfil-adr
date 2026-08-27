@@ -23,7 +23,8 @@ export const ProjectTimelineSection: React.FC = () => {
       (filterCategory === 'ai-saas' && item.category === 'ai-saas') ||
       (filterCategory === 'teaching' && item.category === 'teaching') ||
       (filterCategory === 'enterprise' && item.category === 'enterprise') ||
-      (filterCategory === 'robotics' && item.category === 'robotics');
+      (filterCategory === 'robotics' && item.category === 'robotics') ||
+      (filterCategory === 'education' && (item.category === 'education' || item.category === 'teaching'));
 
     const matchesSearch =
       searchQuery === '' ||
@@ -37,19 +38,19 @@ export const ProjectTimelineSection: React.FC = () => {
 
   return (
     <section id="timeline-section" className="py-12 bg-slate-950 text-slate-100 border-b border-slate-850">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4 space-y-8">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-950/80 border border-amber-700/50 text-amber-300 text-xs font-semibold mb-2">
               <History className="w-3.5 h-3.5" />
-              <span>Cronología Histórica Completa (1986 – 2026)</span>
+              <span>Cronología Histórica Completa (1985 – 2026)</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              40 Años de Trayectoria & Proyectos
+              41 Años de Trayectoria & Proyectos
             </h2>
             <p className="text-slate-400 text-xs sm:text-sm mt-1 max-w-2xl">
-              Desde el control de robots neumáticos en Basic y C, sistemas comerciales en FoxBase y Visual Basic, hasta dashboards SaaS y orquestación de agentes de IA en Next.js.
+              Desde el génesis autodidacta con Sprites en TI-99/4A, Pascal, Cobol y C en la UTN, sistemas comerciales y robótica, hasta dashboards SaaS y orquestación de agentes de IA en Next.js.
             </p>
           </div>
 

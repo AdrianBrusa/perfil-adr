@@ -19,7 +19,7 @@ import { TRADES_AND_SKILLS } from '../data/personalData';
 export const SkillsTradesSection: React.FC = () => {
   return (
     <section id="trades-section" className="py-12 bg-slate-950 text-slate-100 border-b border-slate-850">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4 space-y-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-purple-950/80 border border-purple-700/50 text-purple-300 text-xs font-semibold">

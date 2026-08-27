@@ -38,7 +38,7 @@ export const JSON_RESUME_DATA = {
       "startDate": "2020-01-01",
       "summary": "Estudio de desarrollo de software AI-Native, dashboards SaaS, soluciones empresariales y orquestación de modelos de lenguaje.",
       "highlights": [
-        "2025-2026: Web FlashPrg Studio (flashprgstudio.com) y flashprg.com.ar en Next.js y JavaScript.",
+        "2025-2026: Plataforma Web FlashPrg Studio (flashprgstudio.com) en Next.js y TypeScript.",
         "2024: Desarrollo de Dashboards SaaS / ERPs en Next.js y TypeScript acelerados con agentes Claude Code, Cursor y DeepSeek R1.",
         "2023: Paneles de administración y ERP/CRM interno en Next.js.",
         "2022: Sistema de Gestión de Criptomonedas y Blockchain en Python y Flask.",
@@ -60,9 +60,9 @@ export const JSON_RESUME_DATA = {
     {
       "name": "Consultoría y Desarrollo de Software Independiente",
       "position": "Analista de Sistemas, Desarrollador & Automatización",
-      "startDate": "1990-01-01",
+      "startDate": "1985-03-01",
       "endDate": "2019-12-31",
-      "summary": "Más de 25 años desarrollando soluciones comerciales, robótica industrial y sistemas a medida.",
+      "summary": "Más de 34 años desarrollando soluciones comerciales, robótica industrial y sistemas a medida.",
       "highlights": [
         "2018: Automatización de Robot Neumático controlado por PC en C; Sistema de Gestión Empresarial en Python y SQL.",
         "2017: Sistema Empresarial en Python con Flask y SQL; Webs interactivas.",
@@ -70,7 +70,10 @@ export const JSON_RESUME_DATA = {
         "2012-2013: Sistemas de Gestión Empresarial en C# y Python con SQL.",
         "1998-1999: Software para Ciber Clubs y Ciber Cafés en Visual Basic y SQL; Simulador en Delphi; Robot neumático en C.",
         "1994-1997: Sistemas para Mutual La Alianza, Almacenes Alba y pistas de carreras Scalextric en Visual Basic y SQL.",
-        "1991-1993: Robot Neumático por PC en Basic (1993); Sistemas en FoxBase (1991-1992); Sistema en Basic TI (1990)."
+        "1991-1993: Robot Neumático por PC en Basic (1993); Sistemas en FoxBase (1991-1992); Sistema en Basic TI (1990).",
+        "1989: Sistemas de Gestión desarrollados en tres paradigmas: Pascal, Cobol y C.",
+        "1986-1988: Desarrollo de programas algorítmicos en Pascal (Prog. I), Cobol (Prog. II) y C (Prog. III) en UTN Rosario.",
+        "1985: Génesis autodidacta: Representación gráfica y animación por hardware (Sprites) de motor de 2 tiempos en Texas Instruments TI-99/4A con TI BASIC y almacenamiento en casete de audio en E.N.E.T. Nº 10."
       ]
     }
   ],
@@ -85,6 +88,13 @@ export const JSON_RESUME_DATA = {
         "Estructuras de Datos y Algoritmos",
         "Bases de Datos Relacionales y SQL"
       ]
+    },
+    {
+      "institution": "Universidad Tecnológica Nacional (UTN) - Facultad Regional Rosario",
+      "area": "Ingeniería en Sistemas de Información (Trayecto Académico)",
+      "studyType": "Programación I (Pascal), II (Cobol) y III (C)",
+      "startDate": "1986",
+      "endDate": "1988"
     },
     {
       "institution": "E.N.E.T. Nº 10 - C.O.N.E.T. (Rosario, Santa Fe, Argentina)",

@@ -59,7 +59,7 @@ export default function App() {
         {activeTab === 'timeline' && (
           <div>
             <div className="bg-slate-900/60 py-6 border-b border-slate-800">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="w-[90%] max-w-[94vw] mx-auto px-2 sm:px-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                   <h1 className="text-2xl sm:text-3xl font-extrabold text-white">Cronología de Proyectos & Desarrollo</h1>
                   <p className="text-xs sm:text-sm text-slate-400">Trayectoria ininterrumpida de 1986 a 2026</p>

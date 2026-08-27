@@ -37,23 +37,23 @@ export const PERSONAL_INFO = {
   tagline: "Analista de Sistemas de Computación | Especialista en IA & Prompt Engineer | Fundador de Flash Prg Studio | Ex Docente de Informática (33+ años)",
   headline: "Especialista en IA & Prompt Engineer | Analista de Sistemas & Full-Stack Developer | Creador de Flash Prg Studio (flashprgstudio.com) | Ex Docente de Informática (33 años) | AI Code Agents & Reasoning LLMs",
   bioParagraphs: [
-    "Analista de Sistemas de Computación, Técnico Mecánico y Especialista en Inteligencia Artificial & Prompt Engineering con más de tres décadas de trayectoria continua en desarrollo de software, robótica, automatización y docencia técnica (1990 – 2026).",
+    "Analista de Sistemas de Computación, Técnico Mecánico y Especialista en Inteligencia Artificial & Prompt Engineering con más de cuatro décadas de trayectoria continua en desarrollo de software, robótica, automatización y docencia técnica (1985 – 2026).",
+    "Pionero autodidacta desde 1985, comenzando con programación de gráficos y Sprites en TI BASIC en una Texas Instruments TI-99/4A guiado exclusivamente por el manual de fábrica y almacenamiento en casete, seguido por formación universitaria en Ingeniería en Sistemas (UTN Rosario: Pascal, Cobol, C) y título de Analista de Sistemas (Instituto Belgrano).",
     "Bilingüe nativo-fluido formado escolarmente en Los Ángeles, California, EE. UU. (1970–1979: Lincoln Elementary School en Lynwood y Our Lady of the Rosary Junior High School en Paramount).",
     "Fundador y Director de Flash Prg Studio (flashprgstudio.com), estudio especializado en desarrollo de software AI-Native, dashboards SaaS, soluciones empresariales y orquestación de modelos de lenguaje.",
     "Formador de generaciones de técnicos e informáticos con 33 años y 2 meses de cátedra ininterrumpida como Docente de Informática en E.E.T. Nº 468 (ex E.N.E.T. Nº 6), desde 1986 hasta 2020.",
-    "Perfil multidisciplinario único que combina sólidos fundamentos algorítmicos clásicos (C, Python, SQL, FoxBase, Delphi, Visual Basic), desarrollo Full-Stack moderno (Next.js, TypeScript, Tailwind), orquestación de agentes autónomos (Claude Code, Cursor, Roo Code, Continue) y oficios técnicos (robótica, domótica, electrónica y mecánica)."
+    "Perfil multidisciplinario único que combina sólidos fundamentos algorítmicos clásicos (C, Pascal, Cobol, Python, SQL, FoxBase, Delphi, Visual Basic), desarrollo Full-Stack moderno (Next.js, TypeScript, Tailwind), orquestación de agentes autónomos (Claude Code, Cursor, Roo Code, Continue) y oficios técnicos (robótica, domótica, electrónica y mecánica)."
   ],
   contact: {
     email: "adrianbrusa@gmail.com",
     website: "https://flashprgstudio.com",
-    websiteAlt: "https://flashprg.com.ar",
     linkedin: "https://linkedin.com/in/adrianbrusa",
     github: "https://github.com/adrianbrusa",
     phoneDisplay: "Rosario, Santa Fe, Argentina (Disponible Remoto / Global)"
   },
   stats: [
     { label: "Años de Docencia Técnica", value: "33+", subtitle: "E.E.T. Nº 468 / E.N.E.T. Nº 6 (1986–2020)" },
-    { label: "Trayectoria en Software", value: "36+", subtitle: "Desde Basic TI (1990) a Next.js (2026)" },
+    { label: "Trayectoria Tecnológica", value: "41+", subtitle: "Desde TI-99/4A (1985) a Next.js / IA (2026)" },
     { label: "Herramientas de IA", value: "10+", subtitle: "Claude Code, Cursor, DeepSeek, Gemini, etc." },
     { label: "Idiomas Oficiales", value: "2", subtitle: "Español (Nativo) & Inglés (Bilingüe USA)" }
   ]
@@ -67,6 +67,14 @@ export const EDUCATION_DATA: EducationItem[] = [
     location: "Rosario, Santa Fe, Argentina",
     description: "Formación superior en análisis y diseño de sistemas, ingeniería de software, estructuras de datos y algoritmos, bases de datos relacionales y arquitectura de información. (Equivalente internacional a B.S. in Computer Systems Analysis / Information Systems).",
     badge: "Título de Grado"
+  },
+  {
+    institution: "Universidad Tecnológica Nacional (UTN) - Facultad Regional Rosario",
+    degree: "Ingeniería en Sistemas de Información (Trayecto Académico)",
+    yearOrPeriod: "1986 – 1988",
+    location: "Rosario, Santa Fe, Argentina",
+    description: "Formación universitaria en algoritmia y estructuras de datos rigurosas: Programación I (Pascal, 1986), Programación II (Cobol, 1987) y Programación III (Lenguaje C, 1988).",
+    badge: "Formación Universitaria"
   },
   {
     institution: "E.N.E.T. Nº 10 - C.O.N.E.T.",
@@ -150,7 +158,7 @@ export const TIMELINE_DATA: TimelineItem[] = [
     periodLabel: "33 Años y 2 Meses",
     title: "Cátedra Docente de Informática en E.E.T. Nº 468 (ex E.N.E.T. Nº 6)",
     category: "teaching",
-    tech: ["Algoritmos", "Estructuras de Datos", "C", "Pascal", "Basic", "Bases de Datos", "Lógica Digital"],
+    tech: ["Algoritmos", "Estructuras de Datos", "C", "Pascal", "Cobol", "Basic", "Bases de Datos", "Lógica Digital"],
     clientOrOrg: "E.E.T. Nº 468 / Ministerio de Educación",
     description: "Desde el 06/11/1986 al 01/01/2020. Más de tres décadas continuas formando a generaciones de técnicos e informáticos en lenguajes de programación, algoritmia y sistemas de computación.",
     highlights: [
@@ -240,6 +248,62 @@ export const TIMELINE_DATA: TimelineItem[] = [
     tech: ["Basic TI", "Texas Instruments", "Algoritmos de Ordenamiento"],
     clientOrOrg: "E.N.E.T. Nº 6",
     description: "Desarrollo del sistema computarizado de orden de méritos para interinatos y suplencias del cuerpo docente en lenguaje Basic."
+  },
+  {
+    id: "1989-sistemas-gestion-pascal-cobol-c",
+    year: "1989",
+    title: "Sistemas de Gestión Multi-Paradigma (Pascal, Cobol y C)",
+    category: "enterprise",
+    tech: ["Turbo Pascal", "Cobol", "Lenguaje C", "Estructuras de Archivos", "MS-DOS"],
+    clientOrOrg: "Desarrollos Comerciales & Gestión",
+    description: "Desarrollo integral de tres sistemas de gestión comercial y administrativa implementados en Pascal, Cobol y C para optimizar el manejo de registros, facturación y cuentas.",
+    highlights: [
+      "Sistema de Gestión en Pascal",
+      "Sistema de Gestión en Cobol",
+      "Sistema de Gestión en C"
+    ]
+  },
+  {
+    id: "1988-utn-programacion-3-c",
+    year: "1988",
+    title: "Programas y Sistemas en C (Programación III - UTN Rosario)",
+    category: "education",
+    tech: ["Lenguaje C", "Punteros", "Manejo de Memoria", "Estructuras de Datos"],
+    clientOrOrg: "UTN Rosario - Ingeniería en Sistemas",
+    description: "Desarrollo de programas y sistemas de cómputo algorítmico avanzado para la materia Programación III en la carrera de Ingeniería en Sistemas de Información."
+  },
+  {
+    id: "1987-utn-programacion-2-cobol",
+    year: "1987",
+    title: "Programas y Sistemas en Cobol (Programación II - UTN Rosario)",
+    category: "education",
+    tech: ["Cobol", "Procesamiento de Archivos Secuenciales e Indexados", "Lógica Contable"],
+    clientOrOrg: "UTN Rosario - Ingeniería en Sistemas",
+    description: "Desarrollo de programas y sistemas administrativos y de procesamiento por lotes para la materia Programación II en la carrera de Ingeniería en Sistemas de Información."
+  },
+  {
+    id: "1986-utn-programacion-1-pascal",
+    year: "1986",
+    title: "Programas y Sistemas en Pascal (Programación I - UTN Rosario)",
+    category: "education",
+    tech: ["Pascal", "Estructuras de Control", "Modularización", "Algoritmos"],
+    clientOrOrg: "UTN Rosario - Ingeniería en Sistemas",
+    description: "Desarrollo de programas estructurados para la materia Programación I en la carrera de Ingeniería en Sistemas de Información."
+  },
+  {
+    id: "1985-ti99-genesis-sprites",
+    year: "1985",
+    title: "Génesis Autodidacta: Representación Gráfica y Animación de Motor de 2 Tiempos en TI-99/4A",
+    category: "robotics",
+    tech: ["Texas Instruments TI-99/4A", "TI BASIC", "Sprites de Hardware", "Grabación en Casete de Audio"],
+    clientOrOrg: "E.N.E.T. Nº 10 (hoy E.E.T. Nº 471)",
+    description: "Hito fundacional épico: sin saber programar previamente y de forma 100% autodidacta guiado únicamente por el manual de uso de fábrica, desarrollo de la simulación gráfica y animación de los ciclos de un motor de dos tiempos utilizando Sprites por hardware en una Texas Instruments TI-99/4A con almacenamiento y carga en cinta de casete de audio.",
+    highlights: [
+      "Desarrollo 100% autodidacta con el manual de uso como única guía",
+      "Programación de Sprites y patrones de píxeles en TI BASIC",
+      "Almacenamiento y carga de código en cinta de casete analógica"
+    ],
+    isFeatured: true
   }
 ];
 
