@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  header,
+  footer,
+  nav,
+  .print\\:hidden,
+  #header-nav,
+  button {
+    display: none !important;
+  }
+
+  #cv-viewer-section {
+    background-color: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+  }
+
+  #printable-cv {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  @page {
+    margin: 1.2cm;
+  }
+}
